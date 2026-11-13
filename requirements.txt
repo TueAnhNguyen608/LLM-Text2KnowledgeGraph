@@ -1,0 +1,11 @@
+torch>=2.1
+transformers>=4.45
+trl>=0.9
+peft>=0.12
+datasets>=2.20
+tokenizers>=0.19
+pydantic>=2.0
+pyyaml
+pandas
+pyarrow
+tqdm
