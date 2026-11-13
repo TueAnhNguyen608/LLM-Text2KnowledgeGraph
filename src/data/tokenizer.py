@@ -4,6 +4,12 @@ from tokenizers import Tokenizer, models, trainers, pre_tokenizers, decoders
 
 def train_bpe_tokenizer(jsonl_path, vocab_size=12000, save_path="data/tokenizer/bpe_tokenizer.json"):
     print("Đang khởi tạo Tokenizer...")
+    
+    # --- DÒNG SỬA LỖI NẰM Ở ĐÂY ---
+    # Tự động tạo thư mục data/tokenizer/ nếu nó chưa tồn tại
+    os.makedirs(os.path.dirname(save_path), exist_ok=True) 
+    # ------------------------------
+
     # Khởi tạo một BPE tokenizer trống
     tokenizer = Tokenizer(models.BPE(unk_token="[UNK]"))
     
