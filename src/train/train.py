@@ -5,10 +5,14 @@ import torch.optim as optim
 from torch.utils.data import DataLoader
 from torch.cuda.amp import autocast, GradScaler
 
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+# Thêm thư mục gốc (text_to_triples) vào sys.path
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '../..')))
+
+# SỬA DÒNG NÀY: Import từ src.config thay vì configs.config
+from src.config import ModelConfig, BASELINE, ABL_PRE_LN, ABL_PRE_LN_SWIGLU, ABL_FULL, ABL_MAX
+
 from src.data.dataset import Text2TriplesDataset, collate_fn
 from src.models.transformer.model import Seq2SeqTransformer
-from src.config import ModelConfig, BASELINE, ABL_PRE_LN, ABL_PRE_LN_SWIGLU, ABL_FULL, ABL_MAX
 from src.train.decode import greedy_decode, beam_search_decode
 from src.train.evaluate import compute_metrics
 
