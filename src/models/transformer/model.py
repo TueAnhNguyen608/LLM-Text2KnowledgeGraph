@@ -72,11 +72,16 @@ class Seq2SeqTransformer(nn.Module):
         self._init_weights()
 
     def _init_weights(self):
-        for p in self.parameters():
+        # FIX: LayerNorm weight (gamma) phải = 1, không phải 0.
+        # Khởi tạo gamma=0 làm LayerNorm triệt tiêu tín hiệu,
+        # đặc biệt khiến Post-LN (baseline) không thể hội tụ.
+        for name, p in self.named_parameters():
             if p.dim() > 1:
                 nn.init.xavier_uniform_(p)
+            elif "norm" in name and "weight" in name:
+                nn.init.ones_(p)        # LayerNorm gamma = 1
             elif p.dim() == 1:
-                nn.init.zeros_(p)
+                nn.init.zeros_(p)       # bias = 0
 
     def generate_square_subsequent_mask(self, sz, device):
         mask = torch.tril(torch.ones((sz, sz), dtype=torch.bool, device=device))

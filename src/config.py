@@ -20,9 +20,11 @@ class ModelConfig:
     label_smoothing: float = 0.0
 
 
+# BASELINE: Post-LN + ReLU + sinusoidal PE (Vaswani 2017)
+# FIX: label_smoothing=0.1 (chuẩn paper gốc) để baseline hội tụ được.
 BASELINE = ModelConfig(
     use_pre_ln=False, ffn_type="relu", use_rel_pos=False,
-    weight_tying=False, drop_path=0.0, label_smoothing=0.0,
+    weight_tying=False, drop_path=0.0, label_smoothing=0.1,
 )
 
 # Cải tiến từng bước (dùng cho ablation)

@@ -8,7 +8,6 @@ from torch.cuda.amp import autocast, GradScaler
 # Thêm thư mục gốc (text_to_triples) vào sys.path
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '../..')))
 
-# SỬA DÒNG NÀY: Import từ src.config thay vì configs.config
 from src.config import ModelConfig, BASELINE, ABL_PRE_LN, ABL_PRE_LN_SWIGLU, ABL_FULL, ABL_MAX
 
 from src.data.dataset import Text2TriplesDataset, collate_fn
@@ -82,7 +81,7 @@ def train_one_config(cfg: ModelConfig, name: str, epochs=10, batch_size=32,
     scaler = GradScaler(enabled=(device.type == "cuda"))
 
     best_val = float("inf")
-    patience = 3
+    patience = 6          # FIX: 6 thay vì 3 (Post-LN cần nhiều thời gian hơn)
     bad_epochs = 0
     log = []
 
@@ -169,7 +168,9 @@ def main():
     }
     results = {}
     for name, cfg in configs.items():
-        ckpt, best_val = train_one_config(cfg, name, epochs=10)
+        # FIX: baseline chạy 15 epoch, các config khác giữ 10
+        n_epochs = 15 if name == "baseline" else 10
+        ckpt, best_val = train_one_config(cfg, name, epochs=n_epochs)
         results[name] = {"ckpt": ckpt, "best_val": best_val}
 
     with open("runs/summary.json", "w") as f:
