@@ -1,0 +1,18 @@
+{
+  "baseline": {
+    "ckpt": "runs/baseline/best.pt",
+    "best_val": 1.417017714032587
+  },
+  "pre_ln": {
+    "ckpt": "runs/pre_ln/best.pt",
+    "best_val": 0.20201763791858024
+  },
+  "pre_ln_swiglu": {
+    "ckpt": "runs/pre_ln_swiglu/best.pt",
+    "best_val": 0.2767715219337985
+  },
+  "full": {
+    "ckpt": "runs/full/best.pt",
+    "best_val": 1.428755281106481
+  }
+}
