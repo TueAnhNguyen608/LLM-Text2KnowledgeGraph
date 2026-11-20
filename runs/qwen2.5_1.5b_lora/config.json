@@ -1,0 +1,28 @@
+{
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "use_4bit": false,
+  "max_seq_length": 512,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "train_file": "data/processed/train.jsonl",
+  "val_file": "data/processed/val.jsonl",
+  "test_file": "data/processed/test.jsonl",
+  "run_name": "qwen2.5_1.5b_lora",
+  "num_epochs": 3,
+  "batch_size": 8,
+  "grad_accum_steps": 2,
+  "learning_rate": 0.0002,
+  "bf16": false,
+  "eval_batch_size": 16,
+  "max_new_tokens": 128
+}
