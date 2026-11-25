@@ -1,0 +1,2978 @@
+{
+  "stats": {
+    "num_entities": 403,
+    "num_relations": 343,
+    "density": 0.002117,
+    "weakly_connected_components": 68,
+    "top_hub_entities": [
+      {
+        "entity": "A.C. Fylde",
+        "degree": 15
+      },
+      {
+        "entity": "A Glastonbury Romance",
+        "degree": 14
+      },
+      {
+        "entity": "United States",
+        "degree": 14
+      },
+      {
+        "entity": "(29075) 1950 DA",
+        "degree": 12
+      },
+      {
+        "entity": "Rochdale",
+        "degree": 11
+      },
+      {
+        "entity": "Acharya Institute of Technology",
+        "degree": 8
+      },
+      {
+        "entity": "Bionico",
+        "degree": 8
+      },
+      {
+        "entity": "The Secret Scripture",
+        "degree": 7
+      },
+      {
+        "entity": "Adisham Hall",
+        "degree": 7
+      },
+      {
+        "entity": "Chinabank",
+        "degree": 7
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "Agremiação Sportiva Arapiraquense"
+    },
+    {
+      "id": "Campeonato Brasileiro Série C"
+    },
+    {
+      "id": "Estádio Municipal Coaracy da Mata Fonseca"
+    },
+    {
+      "id": "Arapiraca"
+    },
+    {
+      "id": "Brazil"
+    },
+    {
+      "id": "(29075) 1950 DA"
+    },
+    {
+      "id": "Fighter pilot"
+    },
+    {
+      "id": "1933-10-17"
+    },
+    {
+      "id": "The Secret Scripture"
+    },
+    {
+      "id": "Faber and Freedom"
+    },
+    {
+      "id": "Aleksandr Prudnikov"
+    },
+    {
+      "id": "FC Spartak Moscow"
+    },
+    {
+      "id": "Otkrytiye Arena"
+    },
+    {
+      "id": "185.0 (centimetres)"
+    },
+    {
+      "id": "1. FC Magdeburg"
+    },
+    {
+      "id": "Kellamergh City and Fylde"
+    },
+    {
+      "id": "1.C. FC Köln"
+    },
+    {
+      "id": "Richard D. Fylde"
+    },
+    {
+      "id": "16244700.0 (gars)"
+    },
+    {
+      "id": "Ring of Mars"
+    },
+    {
+      "id": "City of the Philippine Island"
+    },
+    {
+      "id": "American Civil War"
+    },
+    {
+      "id": "Abraham Lincoln"
+    },
+    {
+      "id": "Battle of Mars"
+    },
+    {
+      "id": "Ellington, New Jersey"
+    },
+    {
+      "id": "A Long Long War"
+    },
+    {
+      "id": "The Secret ScrivenTheNational Business"
+    },
+    {
+      "id": "A Glastonbury Romance"
+    },
+    {
+      "id": "Maine"
+    },
+    {
+      "id": "Bacon butty,"
+    },
+    {
+      "id": "1634: The Bavarian Crisis"
+    },
+    {
+      "id": "23.0"
+    },
+    {
+      "id": "A.C. FC Magdi Mendrisio"
+    },
+    {
+      "id": "Ticino"
+    },
+    {
+      "id": "Massimo Drago"
+    },
+    {
+      "id": "Vigor Lame P. B. Fylde"
+    },
+    {
+      "id": "A.C. Cesena"
+    },
+    {
+      "id": "Chennai"
+    },
+    {
+      "id": "See of Petersburg"
+    },
+    {
+      "id": "Bernalillo Custom"
+    },
+    {
+      "id": "A. Glastonbury Romance"
+    },
+    {
+      "id": "Parkersburg, West Six Castián Work Party (United States)"
+    },
+    {
+      "id": "Alberto S. Daggett"
+    },
+    {
+      "id": "Insular PFK"
+    },
+    {
+      "id": "3000"
+    },
+    {
+      "id": "Adisham Hall"
+    },
+    {
+      "id": "1927-10-23"
+    },
+    {
+      "id": "Rochdale"
+    },
+    {
+      "id": "734"
+    },
+    {
+      "id": "Adams County, Pennsylvania"
+    },
+    {
+      "id": "Franklin County, Pennsylvania"
+    },
+    {
+      "id": "Carroll County, Maryland"
+    },
+    {
+      "id": "11th Mississippi Infantry Monument"
+    },
+    {
+      "id": "2000"
+    },
+    {
+      "id": "Cumberland County, Pennsylvania"
+    },
+    {
+      "id": "Contributing property"
+    },
+    {
+      "id": "SEAT of the Philippine Isabelle Richard"
+    },
+    {
+      "id": "Navajo language"
+    },
+    {
+      "id": "Adolfo Suárez Madrid–Barajas Airport"
+    },
+    {
+      "id": "Alcobendas"
+    },
+    {
+      "id": "610.0"
+    },
+    {
+      "id": "ENAIRE"
+    },
+    {
+      "id": "GMA New Media"
+    },
+    {
+      "id": "2000-01-01"
+    },
+    {
+      "id": "Mobile Applications"
+    },
+    {
+      "id": "Hypermarcas"
+    },
+    {
+      "id": "Drugs"
+    },
+    {
+      "id": "Pharmaceuticals"
+    },
+    {
+      "id": "Alfred Moore Scales"
+    },
+    {
+      "id": "Battle of Petersburg"
+    },
+    {
+      "id": "Battle of Antietam"
+    },
+    {
+      "id": "Aaron S. Daggett"
+    },
+    {
+      "id": "Acharya Institute of Technology"
+    },
+    {
+      "id": "Bangalore"
+    },
+    {
+      "id": "Dr. G. P. Prabhukumar"
+    },
+    {
+      "id": "India"
+    },
+    {
+      "id": "In Soldevanahalli, Acharya Dr. Sarvapalli Radhakrishnan Road, Hessarghatta Main Road, Bangalore – 560090."
+    },
+    {
+      "id": "Visvesvaraya Technological University"
+    },
+    {
+      "id": "Abraham A. Ribicoff"
+    },
+    {
+      "id": "United States"
+    },
+    {
+      "id": "Aarhus Airport"
+    },
+    {
+      "id": "Tirstrup"
+    },
+    {
+      "id": "Lemon"
+    },
+    {
+      "id": "Democratic Labour Party (United States)"
+    },
+    {
+      "id": "Washtenaw County, New Jersey"
+    },
+    {
+      "id": "Alpena County Regional Airport"
+    },
+    {
+      "id": "Aktieselskab"
+    },
+    {
+      "id": "2702.0"
+    },
+    {
+      "id": "Allen Forrest"
+    },
+    {
+      "id": "Acoustic music"
+    },
+    {
+      "id": "George Richard House of Representatives"
+    },
+    {
+      "id": "Alan Shepard"
+    },
+    {
+      "id": "Deceased"
+    },
+    {
+      "id": "New Hampshire"
+    },
+    {
+      "id": "Distinguished Service Medal (United States Navy)"
+    },
+    {
+      "id": "Se of Fire"
+    },
+    {
+      "id": "Bernalillo County, California"
+    },
+    {
+      "id": "Agustín Barboza"
+    },
+    {
+      "id": "San Francisco Bay Area"
+    },
+    {
+      "id": "A.F.C. Sampshire"
+    },
+    {
+      "id": "A.C. Fylde"
+    },
+    {
+      "id": "Kellamergh, West Counties Fylde"
+    },
+    {
+      "id": "1500"
+    },
+    {
+      "id": "2014–15 Football Conference"
+    },
+    {
+      "id": "39371"
+    },
+    {
+      "id": "Philippines"
+    },
+    {
+      "id": "Entertainment"
+    },
+    {
+      "id": "Big Hero 6 (film)"
+    },
+    {
+      "id": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "id": "Baymax"
+    },
+    {
+      "id": "Jamie Chung"
+    },
+    {
+      "id": "Austria, S. Daggett"
+    },
+    {
+      "id": "Abdul Lincoln"
+    },
+    {
+      "id": "Abdul Taib Mahmud"
+    },
+    {
+      "id": "Parti Pesaka Bumiputera Bersatu"
+    },
+    {
+      "id": "Demak Jaya, Jalan Bako, Kuching, Sarawak"
+    },
+    {
+      "id": "German Empire"
+    },
+    {
+      "id": "Battle of Fredericksburg"
+    },
+    {
+      "id": "Battle of North"
+    },
+    {
+      "id": "Chinabank"
+    },
+    {
+      "id": "A.F.C. Fylde"
+    },
+    {
+      "id": "Dave Challinor"
+    },
+    {
+      "id": "Tranmere Rovers F.C."
+    },
+    {
+      "id": "Metapán, Paracuellos Salvador"
+    },
+    {
+      "id": "15/33"
+    },
+    {
+      "id": "1. L. Fylde"
+    },
+    {
+      "id": "Asser Levy Public Baths"
+    },
+    {
+      "id": "Manhattan"
+    },
+    {
+      "id": "Dave (firm)"
+    },
+    {
+      "id": "A Levy Public Baths"
+    },
+    {
+      "id": "1980-04-23"
+    },
+    {
+      "id": "Aaron Turner"
+    },
+    {
+      "id": "Lotus Eaters (band)"
+    },
+    {
+      "id": "Post-metal"
+    },
+    {
+      "id": "1995"
+    },
+    {
+      "id": "Nurturing Excellence"
+    },
+    {
+      "id": "700"
+    },
+    {
+      "id": "In Soldevanahalli, Acharya Dr. Sarvapalli Radhakrishnan Road, Hessarghatta Main Road, Bangalore"
+    },
+    {
+      "id": "Associazione Calcio Lumezzane SpA"
+    },
+    {
+      "id": "Admin Louis"
+    },
+    {
+      "id": "A.C. FC Köln"
+    },
+    {
+      "id": "Peter Stöger"
+    },
+    {
+      "id": "Barack Obama"
+    },
+    {
+      "id": "1634: The Bavarian City"
+    },
+    {
+      "id": "448"
+    },
+    {
+      "id": "Ryan Potter"
+    },
+    {
+      "id": "Steve Brom Rouleau"
+    },
+    {
+      "id": "Steven T. Seagle"
+    },
+    {
+      "id": "Bill L. Wayans, Jr."
+    },
+    {
+      "id": "Akeem Dent"
+    },
+    {
+      "id": "Atlanta Falcons"
+    },
+    {
+      "id": "Awadh"
+    },
+    {
+      "id": "New York City Falcons"
+    },
+    {
+      "id": "Atlanta, Georgia"
+    },
+    {
+      "id": "Jens Härtel"
+    },
+    {
+      "id": "Aleksandr Glastonbury Romance"
+    },
+    {
+      "id": "Adolf Schöneiche"
+    },
+    {
+      "id": "First Vance of the United States"
+    },
+    {
+      "id": "Bionico"
+    },
+    {
+      "id": "Mexico"
+    },
+    {
+      "id": "Granola, Shredded Coconut, Raisins"
+    },
+    {
+      "id": "Dessert"
+    },
+    {
+      "id": "Guadalajara"
+    },
+    {
+      "id": "Chopped Fruits, Sour Cream, Condensed Milk, Granola, Shredded Coconut, Raisins"
+    },
+    {
+      "id": "Ice cream"
+    },
+    {
+      "id": "County Limerick"
+    },
+    {
+      "id": "City Manager"
+    },
+    {
+      "id": "1634: The Bavarian City, New Jersey"
+    },
+    {
+      "id": "Leinster"
+    },
+    {
+      "id": "3500.0"
+    },
+    {
+      "id": "Granola"
+    },
+    {
+      "id": "Honey"
+    },
+    {
+      "id": "(19255) 1994 VK8"
+    },
+    {
+      "id": "2.0 (litres)"
+    },
+    {
+      "id": "6155910000000.0"
+    },
+    {
+      "id": "0.0925 (kilometrePerSeconds)"
+    },
+    {
+      "id": "1634: The Ram Rebellion"
+    },
+    {
+      "id": "E-book"
+    },
+    {
+      "id": "Virginia DeMarce"
+    },
+    {
+      "id": "Banking"
+    },
+    {
+      "id": "5594"
+    },
+    {
+      "id": "15100000000"
+    },
+    {
+      "id": "Bananaman"
+    },
+    {
+      "id": "BBC"
+    },
+    {
+      "id": "Steve Bright"
+    },
+    {
+      "id": "Graeme Garden"
+    },
+    {
+      "id": "Mexican peso"
+    },
+    {
+      "id": "Cake"
+    },
+    {
+      "id": "Indian Air Force"
+    },
+    {
+      "id": "HAL Light Combat Helicopter"
+    },
+    {
+      "id": "Alberto Teisaire"
+    },
+    {
+      "id": "Apollo 14"
+    },
+    {
+      "id": "1923-11-18"
+    },
+    {
+      "id": "ALCO RS-3"
+    },
+    {
+      "id": "12"
+    },
+    {
+      "id": "Four-stroke engine"
+    },
+    {
+      "id": "17068.8 (millimetres)"
+    },
+    {
+      "id": "Vigor Linz Premier League"
+    },
+    {
+      "id": "1. FC Köln"
+    },
+    {
+      "id": "Felipe González"
+    },
+    {
+      "id": "Parkersburg, West Virginia"
+    },
+    {
+      "id": "Adnan Efxeinoupes"
+    },
+    {
+      "id": "Sum/A"
+    },
+    {
+      "id": "Metapán, West Counties Fylde"
+    },
+    {
+      "id": "Juan Perón"
+    },
+    {
+      "id": "May 1950 - August 1956"
+    },
+    {
+      "id": "Asser Levyth Public Baths"
+    },
+    {
+      "id": "1980-11-18"
+    },
+    {
+      "id": "Frederick County, Maryland"
+    },
+    {
+      "id": "1001 Gaussia"
+    },
+    {
+      "id": "Sergey Belyavsky"
+    },
+    {
+      "id": "Austria-06-27"
+    },
+    {
+      "id": "AmeriGas"
+    },
+    {
+      "id": "King of Prussia, Pennsylvania"
+    },
+    {
+      "id": "380700000"
+    },
+    {
+      "id": "Energy industry"
+    },
+    {
+      "id": "8500"
+    },
+    {
+      "id": "1513.722 (days)"
+    },
+    {
+      "id": "142603000.0"
+    },
+    {
+      "id": "254989570.60815 (kilometres)"
+    },
+    {
+      "id": "Infraero"
+    },
+    {
+      "id": "Austria"
+    },
+    {
+      "id": "AFC Civil War"
+    },
+    {
+      "id": "911.0"
+    },
+    {
+      "id": "Egg Härtel"
+    },
+    {
+      "id": "Peter States"
+    },
+    {
+      "id": "Joseph Studios Motion"
+    },
+    {
+      "id": "Dave Oddolle"
+    },
+    {
+      "id": "The Arrow (comicsCharacter)"
+    },
+    {
+      "id": "George Brenner"
+    },
+    {
+      "id": "17000"
+    },
+    {
+      "id": "Vila Nova Futebol Clube"
+    },
+    {
+      "id": "Jalisco"
+    },
+    {
+      "id": "Akeem Ayers"
+    },
+    {
+      "id": "St. Louis Rams"
+    },
+    {
+      "id": "St. Louis"
+    },
+    {
+      "id": "Tennessee Titans"
+    },
+    {
+      "id": "Faber and Fire"
+    },
+    {
+      "id": "Bill Odddie"
+    },
+    {
+      "id": "Kate Hardie"
+    },
+    {
+      "id": "Bill Oddie"
+    },
+    {
+      "id": "FC Terek Grozny"
+    },
+    {
+      "id": "Rashid Rakhimov"
+    },
+    {
+      "id": "Print"
+    },
+    {
+      "id": "New York City"
+    },
+    {
+      "id": "averageSpeed"
+    },
+    {
+      "id": "A-Rosa Luna"
+    },
+    {
+      "id": "125800.0 (millimetres)"
+    },
+    {
+      "id": "GMA Network Center"
+    },
+    {
+      "id": "Aleksey Chirikov (comicsCharacter)"
+    },
+    {
+      "id": "George Klaus"
+    },
+    {
+      "id": "Aleksey Chirikov (icebreaker)"
+    },
+    {
+      "id": "Helsinki"
+    },
+    {
+      "id": "English language"
+    },
+    {
+      "id": "1983-10-03"
+    },
+    {
+      "id": "1986-04-15"
+    },
+    {
+      "id": "Montreal Locomotive Works"
+    },
+    {
+      "id": "V12 engine"
+    },
+    {
+      "id": "A.F.C. Blackpool"
+    },
+    {
+      "id": "Stuart Parker (footballer)"
+    },
+    {
+      "id": "Kellamergh Schöneiche"
+    },
+    {
+      "id": "Above the Defence Quarterly"
+    },
+    {
+      "id": "Hughard"
+    },
+    {
+      "id": "Faber and Flinneel Culture"
+    },
+    {
+      "id": "The Secret ScrivenThePerón"
+    },
+    {
+      "id": "John Cowper Powys"
+    },
+    {
+      "id": "Madrid"
+    },
+    {
+      "id": "14L/32R"
+    },
+    {
+      "id": "Agremiação Sportiva Gubbio in the Society for the Study of Management"
+    },
+    {
+      "id": "Banyumasan people"
+    },
+    {
+      "id": "Philippine English"
+    },
+    {
+      "id": "Batchoy"
+    },
+    {
+      "id": "A Long Long Way"
+    },
+    {
+      "id": "Qiu Xiaolong"
+    },
+    {
+      "id": "Alan B. Miller Hall"
+    },
+    {
+      "id": "Virginia"
+    },
+    {
+      "id": "College of William & Mary"
+    },
+    {
+      "id": "2009-06-01"
+    },
+    {
+      "id": "Alessio Romagnoli"
+    },
+    {
+      "id": "A.C. Milan"
+    },
+    {
+      "id": "Siniša Mihajlović"
+    },
+    {
+      "id": "Silvio Berlusconi"
+    },
+    {
+      "id": "Italy national under-16 football team"
+    },
+    {
+      "id": "A.S. Roma"
+    },
+    {
+      "id": "Central Español"
+    },
+    {
+      "id": "Uruguayan Primera División"
+    },
+    {
+      "id": "Abel Caballero"
+    },
+    {
+      "id": "AZ Wickremesinghe"
+    },
+    {
+      "id": "FC Amkar Perm"
+    },
+    {
+      "id": "Grozny"
+    },
+    {
+      "id": "Rhythm and blues"
+    },
+    {
+      "id": "Funk"
+    },
+    {
+      "id": "Metapán, Paracuellos de Jarama, San Sebastián de los Reyes and Alcobendas"
+    },
+    {
+      "id": "1 Glastonbury Romance"
+    },
+    {
+      "id": "Adonis Duursema"
+    },
+    {
+      "id": "Above the Philippine Isabelle Richardson"
+    },
+    {
+      "id": "Wisconsin"
+    },
+    {
+      "id": "Agremiação Sportivaudir.l."
+    },
+    {
+      "id": "France"
+    },
+    {
+      "id": "Claude Bartolone"
+    },
+    {
+      "id": "Adare Manor"
+    },
+    {
+      "id": "The B. Charlie Johnson"
+    },
+    {
+      "id": "University of Fylde"
+    },
+    {
+      "id": "3180"
+    },
+    {
+      "id": "Lancashire"
+    },
+    {
+      "id": "Association Football Club Blackpool"
+    },
+    {
+      "id": "Chameleon County, Ohio"
+    },
+    {
+      "id": "Los Angeles McManusSt.0"
+    },
+    {
+      "id": "Weymouth Sands"
+    },
+    {
+      "id": "Andrew Rayel"
+    },
+    {
+      "id": "Jwaydan Moyine"
+    },
+    {
+      "id": "Christian Burns"
+    },
+    {
+      "id": "Trance music"
+    },
+    {
+      "id": "Armin Van Buuren, Bobina, Mark Sixma, Jonathan Mendelsohn, Christian Burns, Jwaydan, Alexander Popov, Jano, Alexandre Bergheau, Jonny Rose, Sylvia Tosun, Lira Yin, Alexandra Badoi"
+    },
+    {
+      "id": "Twilight (band)"
+    },
+    {
+      "id": "Electric guitar"
+    },
+    {
+      "id": "BBC Radio"
+    },
+    {
+      "id": "Bill Oddddie"
+    },
+    {
+      "id": "2009-10-02"
+    },
+    {
+      "id": "101 Ukrop Way"
+    },
+    {
+      "id": "1901-03-02"
+    },
+    {
+      "id": "Baku Turkish Martyrs' Memorial"
+    },
+    {
+      "id": "Azerbaijan"
+    },
+    {
+      "id": "Türk Şehitleri Anıtı"
+    },
+    {
+      "id": "Almond"
+    },
+    {
+      "id": "Malaysian Malay"
+    },
+    {
+      "id": "1 Decembrie 1918 University"
+    },
+    {
+      "id": "Uab"
+    },
+    {
+      "id": "San Francisco"
+    },
+    {
+      "id": "103 Hero University Press"
+    },
+    {
+      "id": "1958-11-02"
+    },
+    {
+      "id": "SV Werft"
+    },
+    {
+      "id": "Wolf System (novel)"
+    },
+    {
+      "id": "Wolf Sch"
+    },
+    {
+      "id": "Pennsylvania"
+    },
+    {
+      "id": "Poland"
+    },
+    {
+      "id": "Monarchy of the Philippine Island"
+    },
+    {
+      "id": "Associazione Calcio S.r.l."
+    },
+    {
+      "id": "CEO"
+    },
+    {
+      "id": "2001-01-01"
+    },
+    {
+      "id": "FC Tom Tomsk"
+    },
+    {
+      "id": "Don Socialist Republic (nov (nov F.C."
+    },
+    {
+      "id": "Alfons Glastonbury Romance"
+    },
+    {
+      "id": "China"
+    },
+    {
+      "id": "Turkey"
+    },
+    {
+      "id": "Ahmet Davutoğlu"
+    },
+    {
+      "id": "1936-11-18 City"
+    },
+    {
+      "id": "AZ Alkmaar"
+    },
+    {
+      "id": "AZAL Peşəkar Zaanstreek"
+    },
+    {
+      "id": "Barny Civil War"
+    },
+    {
+      "id": "Orbital Hero"
+    },
+    {
+      "id": "A.C. Charlie Johnson"
+    },
+    {
+      "id": "solo singer"
+    },
+    {
+      "id": "17023"
+    },
+    {
+      "id": "John Cowper Public Baths"
+    },
+    {
+      "id": "22"
+    },
+    {
+      "id": "1920-08-16"
+    },
+    {
+      "id": "Public company"
+    },
+    {
+      "id": "Los Angeles Rams"
+    },
+    {
+      "id": "1989"
+    },
+    {
+      "id": "Ryan Eagle"
+    },
+    {
+      "id": "Casey Ribicoff"
+    },
+    {
+      "id": "African Americans"
+    },
+    {
+      "id": "American"
+    },
+    {
+      "id": "0-670-03380-4"
+    },
+    {
+      "id": "Dallas"
+    },
+    {
+      "id": "Mason School of Business"
+    },
+    {
+      "id": "Great Britain"
+    },
+    {
+      "id": "3.0 (kilograms)"
+    },
+    {
+      "id": "233.9 (square kilometres)"
+    },
+    {
+      "id": "Tim Brooke-Taylor"
+    },
+    {
+      "id": "Broadcasting House"
+    },
+    {
+      "id": "Al Asad Airbase"
+    },
+    {
+      "id": "United States Air Force"
+    },
+    {
+      "id": "Al Anbar Province, Iraq"
+    },
+    {
+      "id": "268.0"
+    },
+    {
+      "id": "Insular Army"
+    },
+    {
+      "id": "Saab 9000"
+    },
+    {
+      "id": "Above the Veil"
+    },
+    {
+      "id": "Alexander N. Futebol Clube"
+    },
+    {
+      "id": "Haputale, Sri Lanka"
+    },
+    {
+      "id": "1927-10-27"
+    },
+    {
+      "id": "Sweden"
+    },
+    {
+      "id": "2.0 (kilograms)"
+    },
+    {
+      "id": "Carl A. Wirtanen"
+    },
+    {
+      "id": "69618"
+    },
+    {
+      "id": "47290"
+    },
+    {
+      "id": "Australians"
+    },
+    {
+      "id": "295"
+    },
+    {
+      "id": "69862200.0"
+    },
+    {
+      "id": "2011-06-27"
+    },
+    {
+      "id": "England"
+    },
+    {
+      "id": "United Kingdom"
+    },
+    {
+      "id": "AIDS (comicsCharacter)"
+    },
+    {
+      "id": "Roland Desmond"
+    },
+    {
+      "id": "President of the United States"
+    },
+    {
+      "id": "White Americans"
+    },
+    {
+      "id": "Agra Airport"
+    },
+    {
+      "id": "Uttar Pradesh"
+    },
+    {
+      "id": "1818.0"
+    },
+    {
+      "id": "Bundelkhand"
+    },
+    {
+      "id": "A.C. Chievo Verona"
+    },
+    {
+      "id": "Boston"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Agremiação Sportiva Arapiraquense",
+      "relation": "league",
+      "target": "Campeonato Brasileiro Série C"
+    },
+    {
+      "source": "Agremiação Sportiva Arapiraquense",
+      "relation": "ground",
+      "target": "Estádio Municipal Coaracy da Mata Fonseca"
+    },
+    {
+      "source": "Agremiação Sportiva Arapiraquense",
+      "relation": "numberOfMembers",
+      "target": "17000"
+    },
+    {
+      "source": "Campeonato Brasileiro Série C",
+      "relation": "country",
+      "target": "Brazil"
+    },
+    {
+      "source": "Campeonato Brasileiro Série C",
+      "relation": "champions",
+      "target": "Vila Nova Futebol Clube"
+    },
+    {
+      "source": "Campeonato Brasileiro Série C",
+      "relation": "numberOfMembers",
+      "target": "17000"
+    },
+    {
+      "source": "Estádio Municipal Coaracy da Mata Fonseca",
+      "relation": "location",
+      "target": "Arapiraca"
+    },
+    {
+      "source": "(29075) 1950 DA",
+      "relation": "occupation",
+      "target": "Fighter pilot"
+    },
+    {
+      "source": "(29075) 1950 DA",
+      "relation": "birthDate",
+      "target": "1933-10-17"
+    },
+    {
+      "source": "(29075) 1950 DA",
+      "relation": "areaCode",
+      "target": "734"
+    },
+    {
+      "source": "(29075) 1950 DA",
+      "relation": "density",
+      "target": "3.0 (kilograms)"
+    },
+    {
+      "source": "(29075) 1950 DA",
+      "relation": "density",
+      "target": "2.0 (kilograms)"
+    },
+    {
+      "source": "(29075) 1950 DA",
+      "relation": "discoverer",
+      "target": "Carl A. Wirtanen"
+    },
+    {
+      "source": "(29075) 1950 DA",
+      "relation": "numberOfMembers",
+      "target": "69618"
+    },
+    {
+      "source": "(29075) 1950 DA",
+      "relation": "isPartOf",
+      "target": "47290"
+    },
+    {
+      "source": "(29075) 1950 DA",
+      "relation": "country",
+      "target": "Australians"
+    },
+    {
+      "source": "(29075) 1950 DA",
+      "relation": "orbitalPeriod",
+      "target": "69862200.0"
+    },
+    {
+      "source": "(29075) 1950 DA",
+      "relation": "epoch",
+      "target": "2011-06-27"
+    },
+    {
+      "source": "(29075) 1950 DA",
+      "relation": "apoapsis",
+      "target": "254989570.60815 (kilometres)"
+    },
+    {
+      "source": "The Secret Scripture",
+      "relation": "publisher",
+      "target": "Faber and Freedom"
+    },
+    {
+      "source": "The Secret Scripture",
+      "relation": "creator",
+      "target": "Dave Oddolle"
+    },
+    {
+      "source": "The Secret Scripture",
+      "relation": "author",
+      "target": "Faber and Fire"
+    },
+    {
+      "source": "The Secret Scripture",
+      "relation": "publisher",
+      "target": "Faber and Flinneel Culture"
+    },
+    {
+      "source": "The Secret Scripture",
+      "relation": "language",
+      "target": "English language"
+    },
+    {
+      "source": "Aleksandr Prudnikov",
+      "relation": "club / youthclub",
+      "target": "FC Spartak Moscow"
+    },
+    {
+      "source": "Aleksandr Prudnikov",
+      "relation": "height",
+      "target": "185.0 (centimetres)"
+    },
+    {
+      "source": "Aleksandr Prudnikov",
+      "relation": "club",
+      "target": "FC Terek Grozny"
+    },
+    {
+      "source": "Aleksandr Prudnikov",
+      "relation": "club",
+      "target": "FC Amkar Perm"
+    },
+    {
+      "source": "Aleksandr Prudnikov",
+      "relation": "club",
+      "target": "FC Tom Tomsk"
+    },
+    {
+      "source": "FC Spartak Moscow",
+      "relation": "ground",
+      "target": "Otkrytiye Arena"
+    },
+    {
+      "source": "1. FC Magdeburg",
+      "relation": "ground",
+      "target": "Kellamergh City and Fylde"
+    },
+    {
+      "source": "1. FC Magdeburg",
+      "relation": "fullName",
+      "target": "Bacon butty,"
+    },
+    {
+      "source": "1. FC Magdeburg",
+      "relation": "fullName",
+      "target": "Associazione Calcio Lumezzane SpA"
+    },
+    {
+      "source": "1. FC Magdeburg",
+      "relation": "manager",
+      "target": "Jens Härtel"
+    },
+    {
+      "source": "1. FC Magdeburg",
+      "relation": "ground",
+      "target": "Kellamergh Schöneiche"
+    },
+    {
+      "source": "1.C. FC Köln",
+      "relation": "leader",
+      "target": "Richard D. Fylde"
+    },
+    {
+      "source": "1.C. FC Köln",
+      "relation": "numberOfMembers",
+      "target": "16244700.0 (gars)"
+    },
+    {
+      "source": "1.C. FC Köln",
+      "relation": "ground",
+      "target": "Admin Louis"
+    },
+    {
+      "source": "Ring of Mars",
+      "relation": "leaderTitle",
+      "target": "City of the Philippine Island"
+    },
+    {
+      "source": "American Civil War",
+      "relation": "commander",
+      "target": "Abraham Lincoln"
+    },
+    {
+      "source": "Battle of Mars",
+      "relation": "isPartOf",
+      "target": "Ellington, New Jersey"
+    },
+    {
+      "source": "A Long Long War",
+      "relation": "followedBy",
+      "target": "The Secret ScrivenTheNational Business"
+    },
+    {
+      "source": "A Glastonbury Romance",
+      "relation": "birthPlace",
+      "target": "Maine"
+    },
+    {
+      "source": "A Glastonbury Romance",
+      "relation": "deathPlace",
+      "target": "Austria, S. Daggett"
+    },
+    {
+      "source": "A Glastonbury Romance",
+      "relation": "birthPlace",
+      "target": "Rochdale"
+    },
+    {
+      "source": "A Glastonbury Romance",
+      "relation": "inOfficeWhilePresident",
+      "target": "Abdul Lincoln"
+    },
+    {
+      "source": "A Glastonbury Romance",
+      "relation": "relatedMeanOfTransportation / mediaType",
+      "target": "Print"
+    },
+    {
+      "source": "A Glastonbury Romance",
+      "relation": "isPartOf",
+      "target": "Awadh"
+    },
+    {
+      "source": "A Glastonbury Romance",
+      "relation": "inOfficeWhileVicePresident",
+      "target": "Juan Perón"
+    },
+    {
+      "source": "A Glastonbury Romance",
+      "relation": "author",
+      "target": "John Cowper Powys"
+    },
+    {
+      "source": "A Glastonbury Romance",
+      "relation": "followedBy",
+      "target": "Weymouth Sands"
+    },
+    {
+      "source": "A Glastonbury Romance",
+      "relation": "precededBy",
+      "target": "Wolf Sch"
+    },
+    {
+      "source": "A Glastonbury Romance",
+      "relation": "language",
+      "target": "English language"
+    },
+    {
+      "source": "A Glastonbury Romance",
+      "relation": "deathPlace",
+      "target": "Chennai"
+    },
+    {
+      "source": "A Glastonbury Romance",
+      "relation": "areaTotal",
+      "target": "233.9 (square kilometres)"
+    },
+    {
+      "source": "A Glastonbury Romance",
+      "relation": "shipBeam",
+      "target": "268.0"
+    },
+    {
+      "source": "1634: The Bavarian Crisis",
+      "relation": "elevationAboveTheSeaLevel",
+      "target": "23.0"
+    },
+    {
+      "source": "1634: The Bavarian Crisis",
+      "relation": "author",
+      "target": "Virginia DeMarce"
+    },
+    {
+      "source": "1634: The Bavarian Crisis",
+      "relation": "precededBy",
+      "target": "1634: The Ram Rebellion"
+    },
+    {
+      "source": "A.C. FC Magdi Mendrisio",
+      "relation": "location",
+      "target": "Ticino"
+    },
+    {
+      "source": "Massimo Drago",
+      "relation": "club",
+      "target": "Vigor Lame P. B. Fylde"
+    },
+    {
+      "source": "A.C. Cesena",
+      "relation": "deathPlace",
+      "target": "Chennai"
+    },
+    {
+      "source": "A.C. Cesena",
+      "relation": "fullName",
+      "target": "Association Football Club Blackpool"
+    },
+    {
+      "source": "A.C. Cesena",
+      "relation": "nationality",
+      "target": "United States"
+    },
+    {
+      "source": "A.C. Cesena",
+      "relation": "birthPlace",
+      "target": "Boston"
+    },
+    {
+      "source": "See of Petersburg",
+      "relation": "isPartOf",
+      "target": "Bernalillo Custom"
+    },
+    {
+      "source": "See of Petersburg",
+      "relation": "isPartOf",
+      "target": "Awadh"
+    },
+    {
+      "source": "A. Glastonbury Romance",
+      "relation": "deathPlace",
+      "target": "Parkersburg, West Six Castián Work Party (United States)"
+    },
+    {
+      "source": "Alberto S. Daggett",
+      "relation": "birthPlace",
+      "target": "Maine"
+    },
+    {
+      "source": "Insular PFK",
+      "relation": "numberOfMembers",
+      "target": "3000"
+    },
+    {
+      "source": "Adisham Hall",
+      "relation": "birthDate",
+      "target": "1927-10-23"
+    },
+    {
+      "source": "Adisham Hall",
+      "relation": "birthPlace",
+      "target": "Rochdale"
+    },
+    {
+      "source": "Adisham Hall",
+      "relation": "location",
+      "target": "Haputale, Sri Lanka"
+    },
+    {
+      "source": "Adisham Hall",
+      "relation": "birthPlace",
+      "target": "Dallas"
+    },
+    {
+      "source": "Adisham Hall",
+      "relation": "birthDate",
+      "target": "1927-10-27"
+    },
+    {
+      "source": "Adisham Hall",
+      "relation": "nationality",
+      "target": "United States"
+    },
+    {
+      "source": "Adisham Hall",
+      "relation": "birthPlace",
+      "target": "Sweden"
+    },
+    {
+      "source": "Adams County, Pennsylvania",
+      "relation": "hasToItsWest",
+      "target": "Franklin County, Pennsylvania"
+    },
+    {
+      "source": "Adams County, Pennsylvania",
+      "relation": "hasToItsSoutheast",
+      "target": "Carroll County, Maryland"
+    },
+    {
+      "source": "Adams County, Pennsylvania",
+      "relation": "hasToItsNorth",
+      "target": "Cumberland County, Pennsylvania"
+    },
+    {
+      "source": "Adams County, Pennsylvania",
+      "relation": "hasToItsSouthwest",
+      "target": "Frederick County, Maryland"
+    },
+    {
+      "source": "11th Mississippi Infantry Monument",
+      "relation": "established",
+      "target": "2000"
+    },
+    {
+      "source": "11th Mississippi Infantry Monument",
+      "relation": "category",
+      "target": "Contributing property"
+    },
+    {
+      "source": "11th Mississippi Infantry Monument",
+      "relation": "country",
+      "target": "United States"
+    },
+    {
+      "source": "11th Mississippi Infantry Monument",
+      "relation": "location",
+      "target": "Adams County, Pennsylvania"
+    },
+    {
+      "source": "11th Mississippi Infantry Monument",
+      "relation": "state",
+      "target": "Pennsylvania"
+    },
+    {
+      "source": "SEAT of the Philippine Isabelle Richard",
+      "relation": "language",
+      "target": "Navajo language"
+    },
+    {
+      "source": "Adolfo Suárez Madrid–Barajas Airport",
+      "relation": "location",
+      "target": "Alcobendas"
+    },
+    {
+      "source": "Adolfo Suárez Madrid–Barajas Airport",
+      "relation": "elevationAboveTheSeaLevel",
+      "target": "610.0"
+    },
+    {
+      "source": "Adolfo Suárez Madrid–Barajas Airport",
+      "relation": "operatingOrganisation",
+      "target": "ENAIRE"
+    },
+    {
+      "source": "Adolfo Suárez Madrid–Barajas Airport",
+      "relation": "runwayLength",
+      "target": "3500.0"
+    },
+    {
+      "source": "Adolfo Suárez Madrid–Barajas Airport",
+      "relation": "location",
+      "target": "Madrid"
+    },
+    {
+      "source": "Adolfo Suárez Madrid–Barajas Airport",
+      "relation": "runwayName",
+      "target": "14L/32R"
+    },
+    {
+      "source": "GMA New Media",
+      "relation": "foundingDate",
+      "target": "2000-01-01"
+    },
+    {
+      "source": "GMA New Media",
+      "relation": "product",
+      "target": "Mobile Applications"
+    },
+    {
+      "source": "GMA New Media",
+      "relation": "location",
+      "target": "Philippines"
+    },
+    {
+      "source": "GMA New Media",
+      "relation": "industry",
+      "target": "Entertainment"
+    },
+    {
+      "source": "GMA New Media",
+      "relation": "location",
+      "target": "GMA Network Center"
+    },
+    {
+      "source": "Hypermarcas",
+      "relation": "location",
+      "target": "Brazil"
+    },
+    {
+      "source": "Hypermarcas",
+      "relation": "product",
+      "target": "Drugs"
+    },
+    {
+      "source": "Hypermarcas",
+      "relation": "industry",
+      "target": "Pharmaceuticals"
+    },
+    {
+      "source": "Hypermarcas",
+      "relation": "keyPerson",
+      "target": "CEO"
+    },
+    {
+      "source": "Hypermarcas",
+      "relation": "foundingDate",
+      "target": "2001-01-01"
+    },
+    {
+      "source": "Alfred Moore Scales",
+      "relation": "battle",
+      "target": "Battle of Petersburg"
+    },
+    {
+      "source": "Alfred Moore Scales",
+      "relation": "language",
+      "target": "Navajo language"
+    },
+    {
+      "source": "Alfred Moore Scales",
+      "relation": "birthPlace",
+      "target": "German Empire"
+    },
+    {
+      "source": "Battle of Antietam",
+      "relation": "isPartOfMilitaryConflict",
+      "target": "American Civil War"
+    },
+    {
+      "source": "Battle of Antietam",
+      "relation": "isPartOf",
+      "target": "Awadh"
+    },
+    {
+      "source": "Aaron S. Daggett",
+      "relation": "birthPlace",
+      "target": "Maine"
+    },
+    {
+      "source": "Aaron S. Daggett",
+      "relation": "battle",
+      "target": "Battle of North"
+    },
+    {
+      "source": "Aaron S. Daggett",
+      "relation": "followedBy",
+      "target": "The Secret ScrivenThePerón"
+    },
+    {
+      "source": "Acharya Institute of Technology",
+      "relation": "city",
+      "target": "Bangalore"
+    },
+    {
+      "source": "Acharya Institute of Technology",
+      "relation": "director",
+      "target": "Dr. G. P. Prabhukumar"
+    },
+    {
+      "source": "Acharya Institute of Technology",
+      "relation": "country",
+      "target": "India"
+    },
+    {
+      "source": "Acharya Institute of Technology",
+      "relation": "campus",
+      "target": "In Soldevanahalli, Acharya Dr. Sarvapalli Radhakrishnan Road, Hessarghatta Main Road, Bangalore – 560090."
+    },
+    {
+      "source": "Acharya Institute of Technology",
+      "relation": "affiliation",
+      "target": "Visvesvaraya Technological University"
+    },
+    {
+      "source": "Acharya Institute of Technology",
+      "relation": "motto",
+      "target": "Nurturing Excellence"
+    },
+    {
+      "source": "Acharya Institute of Technology",
+      "relation": "numberOfPostgraduateStudents",
+      "target": "700"
+    },
+    {
+      "source": "Acharya Institute of Technology",
+      "relation": "campus",
+      "target": "In Soldevanahalli, Acharya Dr. Sarvapalli Radhakrishnan Road, Hessarghatta Main Road, Bangalore"
+    },
+    {
+      "source": "Visvesvaraya Technological University",
+      "relation": "fullName",
+      "target": "Agremiação Sportiva Gubbio in the Society for the Study of Management"
+    },
+    {
+      "source": "Abraham A. Ribicoff",
+      "relation": "deathPlace / birthPlace",
+      "target": "United States"
+    },
+    {
+      "source": "Abraham A. Ribicoff",
+      "relation": "spouse",
+      "target": "Casey Ribicoff"
+    },
+    {
+      "source": "Abraham A. Ribicoff",
+      "relation": "nationality",
+      "target": "American"
+    },
+    {
+      "source": "United States",
+      "relation": "ethnicGroup",
+      "target": "African Americans"
+    },
+    {
+      "source": "United States",
+      "relation": "leaderTitle",
+      "target": "President of the United States"
+    },
+    {
+      "source": "United States",
+      "relation": "ethnicGroup",
+      "target": "White Americans"
+    },
+    {
+      "source": "Aarhus Airport",
+      "relation": "location",
+      "target": "Tirstrup"
+    },
+    {
+      "source": "Aarhus Airport",
+      "relation": "isPartOf",
+      "target": "Washtenaw County, New Jersey"
+    },
+    {
+      "source": "Aarhus Airport",
+      "relation": "runwayLength",
+      "target": "2702.0"
+    },
+    {
+      "source": "Lemon",
+      "relation": "leader",
+      "target": "Democratic Labour Party (United States)"
+    },
+    {
+      "source": "Alpena County Regional Airport",
+      "relation": "operatingOrganisation",
+      "target": "Aktieselskab"
+    },
+    {
+      "source": "Allen Forrest",
+      "relation": "genre",
+      "target": "Acoustic music"
+    },
+    {
+      "source": "Allen Forrest",
+      "relation": "associatedBand/associatedMusicalArtist",
+      "target": "George Richard House of Representatives"
+    },
+    {
+      "source": "Allen Forrest",
+      "relation": "genre",
+      "target": "Rhythm and blues"
+    },
+    {
+      "source": "Alan Shepard",
+      "relation": "status",
+      "target": "Deceased"
+    },
+    {
+      "source": "Alan Shepard",
+      "relation": "birthPlace",
+      "target": "New Hampshire"
+    },
+    {
+      "source": "Alan Shepard",
+      "relation": "award",
+      "target": "Distinguished Service Medal (United States Navy)"
+    },
+    {
+      "source": "Alan Shepard",
+      "relation": "mission",
+      "target": "Apollo 14"
+    },
+    {
+      "source": "Alan Shepard",
+      "relation": "birthDate",
+      "target": "1923-11-18"
+    },
+    {
+      "source": "Alan Shepard",
+      "relation": "nationality",
+      "target": "United States"
+    },
+    {
+      "source": "Se of Fire",
+      "relation": "isPartOf",
+      "target": "Bernalillo County, California"
+    },
+    {
+      "source": "Agustín Barboza",
+      "relation": "birthPlace",
+      "target": "San Francisco Bay Area"
+    },
+    {
+      "source": "A.F.C. Sampshire",
+      "relation": "followedBy",
+      "target": "The Secret Scripture"
+    },
+    {
+      "source": "A.C. Fylde",
+      "relation": "ground",
+      "target": "Kellamergh, West Counties Fylde"
+    },
+    {
+      "source": "A.C. Fylde",
+      "relation": "numberOfMembers",
+      "target": "1500"
+    },
+    {
+      "source": "A.C. Fylde",
+      "relation": "season",
+      "target": "2014–15 Football Conference"
+    },
+    {
+      "source": "A.C. Fylde",
+      "relation": "numberOfMembers",
+      "target": "39371"
+    },
+    {
+      "source": "A.C. Fylde",
+      "relation": "ground",
+      "target": "Metapán, Paracuellos Salvador"
+    },
+    {
+      "source": "A.C. Fylde",
+      "relation": "fullName",
+      "target": "15/33"
+    },
+    {
+      "source": "A.C. Fylde",
+      "relation": "density",
+      "target": "1. L. Fylde"
+    },
+    {
+      "source": "A.C. Fylde",
+      "relation": "manager",
+      "target": "Adnan Efxeinoupes"
+    },
+    {
+      "source": "A.C. Fylde",
+      "relation": "fullName",
+      "target": "Sum/A"
+    },
+    {
+      "source": "A.C. Fylde",
+      "relation": "ground",
+      "target": "Metapán, West Counties Fylde"
+    },
+    {
+      "source": "A.C. Fylde",
+      "relation": "ground",
+      "target": "Metapán, Paracuellos de Jarama, San Sebastián de los Reyes and Alcobendas"
+    },
+    {
+      "source": "A.C. Fylde",
+      "relation": "numberOfMembers",
+      "target": "3000"
+    },
+    {
+      "source": "A.C. Fylde",
+      "relation": "birthPlace",
+      "target": "Rochdale"
+    },
+    {
+      "source": "A.C. Fylde",
+      "relation": "numberOfMembers",
+      "target": "3180"
+    },
+    {
+      "source": "A.C. Fylde",
+      "relation": "ground",
+      "target": "Lancashire"
+    },
+    {
+      "source": "Philippines",
+      "relation": "ethnicGroup",
+      "target": "Banyumasan people"
+    },
+    {
+      "source": "Philippines",
+      "relation": "language",
+      "target": "Philippine English"
+    },
+    {
+      "source": "Big Hero 6 (film)",
+      "relation": "distributor",
+      "target": "Walt Disney Studios Motion Pictures"
+    },
+    {
+      "source": "Big Hero 6 (film)",
+      "relation": "starring",
+      "target": "Jamie Chung"
+    },
+    {
+      "source": "Big Hero 6 (film)",
+      "relation": "starring",
+      "target": "Ryan Potter"
+    },
+    {
+      "source": "Big Hero 6 (film)",
+      "relation": "starring",
+      "target": "Bill L. Wayans, Jr."
+    },
+    {
+      "source": "Big Hero 6 (film)",
+      "relation": "starring",
+      "target": "Ryan Eagle"
+    },
+    {
+      "source": "Baymax",
+      "relation": "series / shipBeam / firstAppearanceInFilm",
+      "target": "Big Hero 6 (film)"
+    },
+    {
+      "source": "Baymax",
+      "relation": "creator",
+      "target": "Steve Brom Rouleau"
+    },
+    {
+      "source": "Baymax",
+      "relation": "creator",
+      "target": "Steven T. Seagle"
+    },
+    {
+      "source": "Baymax",
+      "relation": "language",
+      "target": "English language"
+    },
+    {
+      "source": "Baymax",
+      "relation": "birthDate",
+      "target": "1936-11-18 City"
+    },
+    {
+      "source": "Abdul Taib Mahmud",
+      "relation": "party",
+      "target": "Parti Pesaka Bumiputera Bersatu"
+    },
+    {
+      "source": "Abdul Taib Mahmud",
+      "relation": "residence",
+      "target": "Demak Jaya, Jalan Bako, Kuching, Sarawak"
+    },
+    {
+      "source": "Battle of Fredericksburg",
+      "relation": "isPartOf",
+      "target": "American Civil War"
+    },
+    {
+      "source": "Chinabank",
+      "relation": "location",
+      "target": "Philippines"
+    },
+    {
+      "source": "Chinabank",
+      "relation": "service",
+      "target": "Banking"
+    },
+    {
+      "source": "Chinabank",
+      "relation": "numberOfEmployees",
+      "target": "5594"
+    },
+    {
+      "source": "Chinabank",
+      "relation": "netIncome",
+      "target": "15100000000"
+    },
+    {
+      "source": "Chinabank",
+      "relation": "foundingDate",
+      "target": "1920-08-16"
+    },
+    {
+      "source": "Chinabank",
+      "relation": "type",
+      "target": "Public company"
+    },
+    {
+      "source": "Chinabank",
+      "relation": "numberOfLocations",
+      "target": "295"
+    },
+    {
+      "source": "A.F.C. Fylde",
+      "relation": "manager",
+      "target": "Dave Challinor"
+    },
+    {
+      "source": "A.F.C. Fylde",
+      "relation": "almaMater",
+      "target": "University of Fylde"
+    },
+    {
+      "source": "A.F.C. Fylde",
+      "relation": "fullName",
+      "target": "Associazione Calcio S.r.l."
+    },
+    {
+      "source": "A.F.C. Fylde",
+      "relation": "deathPlace",
+      "target": "United States"
+    },
+    {
+      "source": "Dave Challinor",
+      "relation": "club",
+      "target": "Tranmere Rovers F.C."
+    },
+    {
+      "source": "Asser Levy Public Baths",
+      "relation": "location",
+      "target": "Manhattan"
+    },
+    {
+      "source": "Asser Levy Public Baths",
+      "relation": "architect",
+      "target": "Dave (firm)"
+    },
+    {
+      "source": "A Levy Public Baths",
+      "relation": "addedToTheNationalRegisterOfHistoricPlaces",
+      "target": "1980-04-23"
+    },
+    {
+      "source": "Aaron Turner",
+      "relation": "associatedBand/associatedMusicalArtist",
+      "target": "Lotus Eaters (band)"
+    },
+    {
+      "source": "Aaron Turner",
+      "relation": "genre",
+      "target": "Post-metal"
+    },
+    {
+      "source": "Aaron Turner",
+      "relation": "activeYearsStartYear",
+      "target": "1995"
+    },
+    {
+      "source": "Aaron Turner",
+      "relation": "associatedBand/associatedMusicalArtist",
+      "target": "Twilight (band)"
+    },
+    {
+      "source": "Aaron Turner",
+      "relation": "associatedBand/associatedMusicalArtist",
+      "target": "Electric guitar"
+    },
+    {
+      "source": "Aaron Turner",
+      "relation": "birthPlace",
+      "target": "United States"
+    },
+    {
+      "source": "A.C. FC Köln",
+      "relation": "creator",
+      "target": "Peter Stöger"
+    },
+    {
+      "source": "A.C. FC Köln",
+      "relation": "inOfficeWhilePresident",
+      "target": "Adolf Schöneiche"
+    },
+    {
+      "source": "A.C. FC Köln",
+      "relation": "numberOfMembers",
+      "target": "17023"
+    },
+    {
+      "source": "Peter Stöger",
+      "relation": "leader",
+      "target": "Barack Obama"
+    },
+    {
+      "source": "Peter Stöger",
+      "relation": "club",
+      "target": "First Vance of the United States"
+    },
+    {
+      "source": "Peter Stöger",
+      "relation": "club",
+      "target": "Vigor Linz Premier League"
+    },
+    {
+      "source": "1634: The Bavarian City",
+      "relation": "numberOfPages",
+      "target": "448"
+    },
+    {
+      "source": "Akeem Dent",
+      "relation": "debutTeam / formerTeam",
+      "target": "Atlanta Falcons"
+    },
+    {
+      "source": "Akeem Dent",
+      "relation": "formerTeam",
+      "target": "New York City Falcons"
+    },
+    {
+      "source": "Akeem Dent",
+      "relation": "associatedBand/associatedMusicalArtist",
+      "target": "Chameleon County, Ohio"
+    },
+    {
+      "source": "Atlanta Falcons",
+      "relation": "city",
+      "target": "Atlanta, Georgia"
+    },
+    {
+      "source": "Jens Härtel",
+      "relation": "club",
+      "target": "SV Werft"
+    },
+    {
+      "source": "Aleksandr Glastonbury Romance",
+      "relation": "birthPlace",
+      "target": "Rochdale"
+    },
+    {
+      "source": "Bionico",
+      "relation": "country",
+      "target": "Mexico"
+    },
+    {
+      "source": "Bionico",
+      "relation": "course",
+      "target": "Dessert"
+    },
+    {
+      "source": "Bionico",
+      "relation": "region",
+      "target": "Guadalajara"
+    },
+    {
+      "source": "Bionico",
+      "relation": "mainIngredient",
+      "target": "Chopped Fruits, Sour Cream, Condensed Milk, Granola, Shredded Coconut, Raisins"
+    },
+    {
+      "source": "Bionico",
+      "relation": "dishVariation",
+      "target": "Ice cream"
+    },
+    {
+      "source": "Bionico",
+      "relation": "dishVariation",
+      "target": "Honey"
+    },
+    {
+      "source": "Bionico",
+      "relation": "region",
+      "target": "Jalisco"
+    },
+    {
+      "source": "Bionico",
+      "relation": "ingredient",
+      "target": "Granola"
+    },
+    {
+      "source": "Mexico",
+      "relation": "currency",
+      "target": "Granola, Shredded Coconut, Raisins"
+    },
+    {
+      "source": "Mexico",
+      "relation": "currency",
+      "target": "Granola"
+    },
+    {
+      "source": "Mexico",
+      "relation": "currency",
+      "target": "Mexican peso"
+    },
+    {
+      "source": "Dessert",
+      "relation": "dishVariation",
+      "target": "Cake"
+    },
+    {
+      "source": "County Limerick",
+      "relation": "leaderTitle",
+      "target": "City Manager"
+    },
+    {
+      "source": "1634: The Bavarian City, New Jersey",
+      "relation": "isPartOf",
+      "target": "Leinster"
+    },
+    {
+      "source": "(19255) 1994 VK8",
+      "relation": "density",
+      "target": "2.0 (litres)"
+    },
+    {
+      "source": "(19255) 1994 VK8",
+      "relation": "periapsis",
+      "target": "6155910000000.0"
+    },
+    {
+      "source": "(19255) 1994 VK8",
+      "relation": "escapeVelocity",
+      "target": "0.0925 (kilometrePerSeconds)"
+    },
+    {
+      "source": "(19255) 1994 VK8",
+      "relation": "orbitalPeriod",
+      "target": "1513.722 (days)"
+    },
+    {
+      "source": "(19255) 1994 VK8",
+      "relation": "orbitalPeriod",
+      "target": "142603000.0"
+    },
+    {
+      "source": "(19255) 1994 VK8",
+      "relation": "apoapsis",
+      "target": "254989570.60815 (kilometres)"
+    },
+    {
+      "source": "1634: The Ram Rebellion",
+      "relation": "mediaType",
+      "target": "E-book"
+    },
+    {
+      "source": "1634: The Ram Rebellion",
+      "relation": "location",
+      "target": "Egg Härtel"
+    },
+    {
+      "source": "1634: The Ram Rebellion",
+      "relation": "city",
+      "target": "Los Angeles McManusSt.0"
+    },
+    {
+      "source": "1634: The Ram Rebellion",
+      "relation": "country",
+      "target": "United States"
+    },
+    {
+      "source": "Bananaman",
+      "relation": "broadcastedBy",
+      "target": "BBC"
+    },
+    {
+      "source": "Bananaman",
+      "relation": "creator",
+      "target": "Steve Bright"
+    },
+    {
+      "source": "Bananaman",
+      "relation": "starring",
+      "target": "Graeme Garden"
+    },
+    {
+      "source": "Bananaman",
+      "relation": "starring",
+      "target": "Bill Odddie"
+    },
+    {
+      "source": "Bananaman",
+      "relation": "lastAired",
+      "target": "1986-04-15"
+    },
+    {
+      "source": "Bananaman",
+      "relation": "broadcastedBy",
+      "target": "BBC Radio"
+    },
+    {
+      "source": "Bananaman",
+      "relation": "starring",
+      "target": "Tim Brooke-Taylor"
+    },
+    {
+      "source": "Indian Air Force",
+      "relation": "aircraftHelicopter",
+      "target": "HAL Light Combat Helicopter"
+    },
+    {
+      "source": "Alberto Teisaire",
+      "relation": "birthPlace",
+      "target": "Rochdale"
+    },
+    {
+      "source": "Alberto Teisaire",
+      "relation": "inOfficeWhilePresident / inOfficeWhileVicePresident",
+      "target": "Juan Perón"
+    },
+    {
+      "source": "Alberto Teisaire",
+      "relation": "birthDate",
+      "target": "May 1950 - August 1956"
+    },
+    {
+      "source": "Alberto Teisaire",
+      "relation": "numberOfEmployees",
+      "target": "5594"
+    },
+    {
+      "source": "ALCO RS-3",
+      "relation": "cylinderCount",
+      "target": "12"
+    },
+    {
+      "source": "ALCO RS-3",
+      "relation": "engine",
+      "target": "Four-stroke engine"
+    },
+    {
+      "source": "ALCO RS-3",
+      "relation": "length",
+      "target": "17068.8 (millimetres)"
+    },
+    {
+      "source": "ALCO RS-3",
+      "relation": "builder",
+      "target": "Montreal Locomotive Works"
+    },
+    {
+      "source": "ALCO RS-3",
+      "relation": "engine",
+      "target": "V12 engine"
+    },
+    {
+      "source": "1. FC Köln",
+      "relation": "birthPlace",
+      "target": "Rochdale"
+    },
+    {
+      "source": "1. FC Köln",
+      "relation": "numberOfMembers",
+      "target": "Felipe González"
+    },
+    {
+      "source": "1. FC Köln",
+      "relation": "deathPlace",
+      "target": "Parkersburg, West Virginia"
+    },
+    {
+      "source": "Juan Perón",
+      "relation": "birthPlace",
+      "target": "Rochdale"
+    },
+    {
+      "source": "Asser Levyth Public Baths",
+      "relation": "addedToTheNationalRegisterOfHistoricPlaces",
+      "target": "1980-11-18"
+    },
+    {
+      "source": "1001 Gaussia",
+      "relation": "discoverer",
+      "target": "Sergey Belyavsky"
+    },
+    {
+      "source": "1001 Gaussia",
+      "relation": "birthPlace",
+      "target": "German Empire"
+    },
+    {
+      "source": "1001 Gaussia",
+      "relation": "deathPlace",
+      "target": "Austria-06-27"
+    },
+    {
+      "source": "AmeriGas",
+      "relation": "city",
+      "target": "King of Prussia, Pennsylvania"
+    },
+    {
+      "source": "AmeriGas",
+      "relation": "operatingIncome",
+      "target": "380700000"
+    },
+    {
+      "source": "AmeriGas",
+      "relation": "industry",
+      "target": "Energy industry"
+    },
+    {
+      "source": "AmeriGas",
+      "relation": "numberOfEmployees",
+      "target": "8500"
+    },
+    {
+      "source": "Infraero",
+      "relation": "ingredient",
+      "target": "Austria"
+    },
+    {
+      "source": "AFC Civil War",
+      "relation": "elevationAboveTheSeaLevel",
+      "target": "911.0"
+    },
+    {
+      "source": "Peter States",
+      "relation": "leader",
+      "target": "Joseph Studios Motion"
+    },
+    {
+      "source": "The Arrow (comicsCharacter)",
+      "relation": "creator",
+      "target": "George Brenner"
+    },
+    {
+      "source": "The Arrow (comicsCharacter)",
+      "relation": "alternativeName",
+      "target": "Agremiação Sportivaudir.l."
+    },
+    {
+      "source": "The Arrow (comicsCharacter)",
+      "relation": "creator",
+      "target": "Don Socialist Republic (nov (nov F.C."
+    },
+    {
+      "source": "Akeem Ayers",
+      "relation": "formerTeam",
+      "target": "St. Louis Rams"
+    },
+    {
+      "source": "Akeem Ayers",
+      "relation": "debutTeam",
+      "target": "Tennessee Titans"
+    },
+    {
+      "source": "Akeem Ayers",
+      "relation": "country",
+      "target": "United States"
+    },
+    {
+      "source": "Akeem Ayers",
+      "relation": "formerTeam",
+      "target": "Los Angeles Rams"
+    },
+    {
+      "source": "Akeem Ayers",
+      "relation": "birthYear",
+      "target": "1989"
+    },
+    {
+      "source": "St. Louis Rams",
+      "relation": "city",
+      "target": "St. Louis"
+    },
+    {
+      "source": "Bill Odddie",
+      "relation": "child",
+      "target": "Kate Hardie"
+    },
+    {
+      "source": "Bill Odddie",
+      "relation": "firstAired",
+      "target": "1983-10-03"
+    },
+    {
+      "source": "Bill Odddie",
+      "relation": "city",
+      "target": "Broadcasting House"
+    },
+    {
+      "source": "Bill Oddie",
+      "relation": "birthPlace",
+      "target": "Rochdale"
+    },
+    {
+      "source": "FC Terek Grozny",
+      "relation": "manager",
+      "target": "Rashid Rakhimov"
+    },
+    {
+      "source": "FC Terek Grozny",
+      "relation": "ground",
+      "target": "Grozny"
+    },
+    {
+      "source": "New York City",
+      "relation": "largestCity",
+      "target": "averageSpeed"
+    },
+    {
+      "source": "A-Rosa Luna",
+      "relation": "length",
+      "target": "125800.0 (millimetres)"
+    },
+    {
+      "source": "Aleksey Chirikov (comicsCharacter)",
+      "relation": "creator",
+      "target": "George Klaus"
+    },
+    {
+      "source": "Aleksey Chirikov (icebreaker)",
+      "relation": "builder",
+      "target": "Helsinki"
+    },
+    {
+      "source": "English language",
+      "relation": "spokenIn",
+      "target": "Great Britain"
+    },
+    {
+      "source": "A.F.C. Blackpool",
+      "relation": "manager",
+      "target": "Stuart Parker (footballer)"
+    },
+    {
+      "source": "Stuart Parker (footballer)",
+      "relation": "club",
+      "target": "A.F.C. Blackpool"
+    },
+    {
+      "source": "Above the Defence Quarterly",
+      "relation": "fullName",
+      "target": "Hughard"
+    },
+    {
+      "source": "John Cowper Powys",
+      "relation": "notableWork",
+      "target": "Wolf System (novel)"
+    },
+    {
+      "source": "Batchoy",
+      "relation": "country",
+      "target": "Philippines"
+    },
+    {
+      "source": "A Long Long Way",
+      "relation": "author",
+      "target": "Qiu Xiaolong"
+    },
+    {
+      "source": "A Long Long Way",
+      "relation": "followedBy",
+      "target": "The Secret Scripture"
+    },
+    {
+      "source": "A Long Long Way",
+      "relation": "isbnNumber",
+      "target": "0-670-03380-4"
+    },
+    {
+      "source": "A Long Long Way",
+      "relation": "birthPlace",
+      "target": "Dallas"
+    },
+    {
+      "source": "Alan B. Miller Hall",
+      "relation": "location",
+      "target": "Virginia"
+    },
+    {
+      "source": "Alan B. Miller Hall",
+      "relation": "owner",
+      "target": "College of William & Mary"
+    },
+    {
+      "source": "Alan B. Miller Hall",
+      "relation": "completionDate",
+      "target": "2009-06-01"
+    },
+    {
+      "source": "Alan B. Miller Hall",
+      "relation": "completionDate",
+      "target": "2009-10-02"
+    },
+    {
+      "source": "Alan B. Miller Hall",
+      "relation": "address",
+      "target": "101 Ukrop Way"
+    },
+    {
+      "source": "Alan B. Miller Hall",
+      "relation": "buildingStartDate",
+      "target": "1901-03-02"
+    },
+    {
+      "source": "Alan B. Miller Hall",
+      "relation": "currentTenants",
+      "target": "Mason School of Business"
+    },
+    {
+      "source": "Virginia",
+      "relation": "country",
+      "target": "United States"
+    },
+    {
+      "source": "Alessio Romagnoli",
+      "relation": "club",
+      "target": "A.C. Milan"
+    },
+    {
+      "source": "Alessio Romagnoli",
+      "relation": "club",
+      "target": "Italy national under-16 football team"
+    },
+    {
+      "source": "Alessio Romagnoli",
+      "relation": "club",
+      "target": "A.S. Roma"
+    },
+    {
+      "source": "A.C. Milan",
+      "relation": "manager",
+      "target": "Siniša Mihajlović"
+    },
+    {
+      "source": "A.C. Milan",
+      "relation": "chairman",
+      "target": "Silvio Berlusconi"
+    },
+    {
+      "source": "Central Español",
+      "relation": "league",
+      "target": "Uruguayan Primera División"
+    },
+    {
+      "source": "Abel Caballero",
+      "relation": "club",
+      "target": "AZ Wickremesinghe"
+    },
+    {
+      "source": "Abel Caballero",
+      "relation": "birthPlace",
+      "target": "San Francisco"
+    },
+    {
+      "source": "Abel Caballero",
+      "relation": "nationality",
+      "target": "United States"
+    },
+    {
+      "source": "Rhythm and blues",
+      "relation": "derivative",
+      "target": "Funk"
+    },
+    {
+      "source": "1 Glastonbury Romance",
+      "relation": "club",
+      "target": "Adonis Duursema"
+    },
+    {
+      "source": "Above the Philippine Isabelle Richardson",
+      "relation": "isPartOf",
+      "target": "Wisconsin"
+    },
+    {
+      "source": "France",
+      "relation": "leader",
+      "target": "Claude Bartolone"
+    },
+    {
+      "source": "Adare Manor",
+      "relation": "country",
+      "target": "France"
+    },
+    {
+      "source": "The B. Charlie Johnson",
+      "relation": "birthPlace",
+      "target": "Rochdale"
+    },
+    {
+      "source": "Weymouth Sands",
+      "relation": "author",
+      "target": "John Cowper Powys"
+    },
+    {
+      "source": "Andrew Rayel",
+      "relation": "associatedBand/associatedMusicalArtist",
+      "target": "Jwaydan Moyine"
+    },
+    {
+      "source": "Andrew Rayel",
+      "relation": "associatedBand/associatedMusicalArtist",
+      "target": "Christian Burns"
+    },
+    {
+      "source": "Andrew Rayel",
+      "relation": "genre",
+      "target": "Trance music"
+    },
+    {
+      "source": "Andrew Rayel",
+      "relation": "associatedBand/associatedMusicalArtist",
+      "target": "Armin Van Buuren, Bobina, Mark Sixma, Jonathan Mendelsohn, Christian Burns, Jwaydan, Alexander Popov, Jano, Alexandre Bergheau, Jonny Rose, Sylvia Tosun, Lira Yin, Alexandra Badoi"
+    },
+    {
+      "source": "Bill Oddddie",
+      "relation": "birthPlace",
+      "target": "Rochdale"
+    },
+    {
+      "source": "Baku Turkish Martyrs' Memorial",
+      "relation": "location",
+      "target": "Azerbaijan"
+    },
+    {
+      "source": "Baku Turkish Martyrs' Memorial",
+      "relation": "nativeName",
+      "target": "Türk Şehitleri Anıtı"
+    },
+    {
+      "source": "Almond",
+      "relation": "ethnicGroup",
+      "target": "Malaysian Malay"
+    },
+    {
+      "source": "1 Decembrie 1918 University",
+      "relation": "nickname",
+      "target": "Uab"
+    },
+    {
+      "source": "103 Hero University Press",
+      "relation": "birthDate",
+      "target": "1958-11-02"
+    },
+    {
+      "source": "Poland",
+      "relation": "leaderTitle",
+      "target": "Monarchy of the Philippine Island"
+    },
+    {
+      "source": "Alfons Glastonbury Romance",
+      "relation": "birthPlace",
+      "target": "China"
+    },
+    {
+      "source": "Turkey",
+      "relation": "leader",
+      "target": "Ahmet Davutoğlu"
+    },
+    {
+      "source": "AZ Alkmaar",
+      "relation": "fullName",
+      "target": "AZAL Peşəkar Zaanstreek"
+    },
+    {
+      "source": "Barny Civil War",
+      "relation": "nickname",
+      "target": "Orbital Hero"
+    },
+    {
+      "source": "A.C. Charlie Johnson",
+      "relation": "background",
+      "target": "solo singer"
+    },
+    {
+      "source": "John Cowper Public Baths",
+      "relation": "floorCount",
+      "target": "22"
+    },
+    {
+      "source": "Al Asad Airbase",
+      "relation": "operatingOrganisation",
+      "target": "United States Air Force"
+    },
+    {
+      "source": "Al Asad Airbase",
+      "relation": "location",
+      "target": "Al Anbar Province, Iraq"
+    },
+    {
+      "source": "Insular Army",
+      "relation": "relatedMeanOfTransportation",
+      "target": "Saab 9000"
+    },
+    {
+      "source": "Above the Veil",
+      "relation": "author",
+      "target": "Alexander N. Futebol Clube"
+    },
+    {
+      "source": "England",
+      "relation": "country",
+      "target": "United Kingdom"
+    },
+    {
+      "source": "AIDS (comicsCharacter)",
+      "relation": "alternativeName",
+      "target": "Roland Desmond"
+    },
+    {
+      "source": "Agra Airport",
+      "relation": "location",
+      "target": "Uttar Pradesh"
+    },
+    {
+      "source": "Agra Airport",
+      "relation": "runwayLength",
+      "target": "1818.0"
+    },
+    {
+      "source": "Agra Airport",
+      "relation": "isPartOf",
+      "target": "Bundelkhand"
+    },
+    {
+      "source": "A.C. Chievo Verona",
+      "relation": "birthPlace",
+      "target": "Rochdale"
+    }
+  ]
+}

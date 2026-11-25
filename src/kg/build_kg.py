@@ -2,21 +2,27 @@ import os
 import json
 import argparse
 import networkx as nx
+import matplotlib
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+
+
+def clean_label(text: str) -> str:
+    text = text.replace("[EOS]", "").replace("[BOS]", "").replace("[PAD]", "").replace("[UNK]", " ")
+    return " ".join(text.split())
 
 
 def parse_serialized_triples(text: str) -> list[tuple[str, str, str]]:
     text = text.replace("[EOS]", "").replace("[BOS]", "").replace("[PAD]", "")
     triples = []
     for part in text.split("[SEP]"):
-        segs = [s.strip() for s in part.strip().split("|")]
+        segs = [clean_label(s) for s in part.strip().split("|")]
         if len(segs) == 3 and all(segs):
             triples.append((segs[0], segs[1], segs[2]))
     return triples
 
 
 def build_knowledge_graph(serialized_texts: list[str]) -> nx.DiGraph:
-    """Hợp nhất các bộ ba (Subject, Predicate, Object) thành đồ thị tri thức có hướng."""
     G = nx.DiGraph()
     for text in serialized_texts:
         for subj, pred, obj in parse_serialized_triples(text):
@@ -42,10 +48,9 @@ def summarize_kg(G: nx.DiGraph) -> dict:
     }
 
 
-def export_and_visualize_kg(G: nx.DiGraph, out_dir: str = "runs/kg_output", max_nodes: int = 35):
+def export_and_visualize_kg(G: nx.DiGraph, out_dir: str = "runs/kg_output", max_nodes: int = 25):
     os.makedirs(out_dir, exist_ok=True)
 
-    # 1. Xuất định dạng chuẩn GraphML và JSON
     nx.write_graphml(G, os.path.join(out_dir, "knowledge_graph.graphml"))
     stats = summarize_kg(G)
     kg_json = {
@@ -56,27 +61,34 @@ def export_and_visualize_kg(G: nx.DiGraph, out_dir: str = "runs/kg_output", max_
     with open(os.path.join(out_dir, "knowledge_graph.json"), "w", encoding="utf-8") as f:
         json.dump(kg_json, f, indent=2, ensure_ascii=False)
 
-    # 2. Vẽ đồ thị con trực quan (cụm liên thông lớn nhất) để chèn vào báo cáo
     if G.number_of_nodes() == 0:
         return stats
 
-    largest_cc = max(nx.weakly_connected_components(G), key=len)
-    sub_nodes = list(largest_cc)[:max_nodes]
+    undirected = G.to_undirected()
+    hub_node = max(undirected.degree(), key=lambda x: x[1])[0]
+    sub_nodes = list(nx.bfs_tree(undirected, hub_node, depth_limit=3).nodes())[:max_nodes]
     subG = G.subgraph(sub_nodes)
 
     plt.figure(figsize=(14, 10), dpi=300)
-    pos = nx.spring_layout(subG, k=1.5, seed=42)
-    nx.draw_networkx_nodes(subG, pos, node_size=1300, node_color="#AED6F1", edgecolors="#1B4F72", linewidths=1.5)
-    nx.draw_networkx_labels(subG, pos, font_size=8, font_weight="bold")
-    nx.draw_networkx_edges(subG, pos, arrows=True, arrowsize=18, edge_color="#566573", width=1.3)
+    pos = nx.spring_layout(subG, k=2.2, iterations=100, seed=42)
+
+    nx.draw_networkx_nodes(subG, pos, node_size=1600, node_color="#D6EAF8", edgecolors="#1B4F72", linewidths=1.8)
+    nx.draw_networkx_labels(subG, pos, font_size=8.5, font_weight="bold", font_color="#17202A")
+    nx.draw_networkx_edges(
+        subG, pos, arrows=True, arrowsize=18, edge_color="#5D6D7E", width=1.4,
+        connectionstyle="arc3,rad=0.08", min_source_margin=18, min_target_margin=18
+    )
 
     edge_labels = nx.get_edge_attributes(subG, "relation")
-    nx.draw_networkx_edge_labels(subG, pos, edge_labels=edge_labels, font_size=7, font_color="#922B21")
+    nx.draw_networkx_edge_labels(
+        subG, pos, edge_labels=edge_labels, font_size=7.5, font_color="#922B21",
+        bbox=dict(boxstyle="round,pad=0.15", facecolor="white", edgecolor="none", alpha=0.85)
+    )
 
-    plt.title("Constructed Knowledge Graph (Largest Connected Subgraph)", fontsize=13, fontweight="bold")
+    plt.title("Constructed Knowledge Graph (Connected Subgraph around Hub Entity)", fontsize=13, fontweight="bold", pad=12)
     plt.axis("off")
     plt.tight_layout()
-    plt.savefig(os.path.join(out_dir, "knowledge_graph.png"))
+    plt.savefig(os.path.join(out_dir, "knowledge_graph.png"), bbox_inches="tight")
     plt.close()
     return stats
 
@@ -84,19 +96,14 @@ def export_and_visualize_kg(G: nx.DiGraph, out_dir: str = "runs/kg_output", max_
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--input_jsonl", type=str, default="runs/full/predictions.jsonl")
-    parser.add_argument("--field", type=str, default="pred_serialized")
+    parser.add_argument("--field", type=str, default="pred")
     parser.add_argument("--out_dir", type=str, default="runs/kg_output")
     parser.add_argument("--limit", type=int, default=150)
     args = parser.parse_args()
-
-    if not os.path.exists(args.input_jsonl):
-        args.input_jsonl = "data/processed/test.jsonl"
-        args.field = "target_serialized"
 
     with open(args.input_jsonl, "r", encoding="utf-8") as f:
         texts = [json.loads(line)[args.field] for line in f][: args.limit]
 
     kg = build_knowledge_graph(texts)
     stats = export_and_visualize_kg(kg, out_dir=args.out_dir)
-    print(f"Đã xuất đồ thị KG tại {args.out_dir}:")
     print(json.dumps(stats, indent=2, ensure_ascii=False))
