@@ -1,7 +1,11 @@
 import os
+import sys
 import json
 import torch
 from tqdm import tqdm
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../..")))
+
 from datasets import load_dataset
 from src.models.pretrained.config import LLMConfig
 from src.models.pretrained.lora_llm import load_lora_for_inference, format_prompt

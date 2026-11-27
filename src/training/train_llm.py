@@ -1,6 +1,10 @@
 import os
+import sys
 import json
 import inspect
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../..")))
+
 from datasets import load_dataset
 from trl import SFTTrainer, SFTConfig
 from src.models.pretrained.config import LLMConfig
@@ -39,7 +43,6 @@ def train_llm(cfg: LLMConfig):
         report_to="none",
     )
 
-    # Tương thích tham số max_seq_length / max_length giữa các bản TRL khác nhau trên Kaggle
     sig_params = inspect.signature(SFTConfig.__init__).parameters
     if "max_seq_length" in sig_params:
         sft_kwargs["max_seq_length"] = cfg.max_seq_length

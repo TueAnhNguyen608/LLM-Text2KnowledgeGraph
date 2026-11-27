@@ -17,7 +17,7 @@ from src.train.evaluate import compute_metrics
 
 
 class NoamLR(optim.lr_scheduler._LRScheduler):
-    def __init__(self, optimizer, d_model, warmup_steps=4000, last_epoch=-1):
+    def __init__(self, optimizer, d_model, warmup_steps=1000, last_epoch=-1):
         self.d_model = d_model
         self.warmup_steps = warmup_steps
         super().__init__(optimizer, last_epoch)
@@ -76,12 +76,13 @@ def train_one_config(cfg: ModelConfig, name: str, epochs=10, batch_size=32,
 
     criterion = nn.CrossEntropyLoss(ignore_index=cfg.pad_id,
                                     label_smoothing=cfg.label_smoothing)
+    val_criterion = nn.CrossEntropyLoss(ignore_index=cfg.pad_id)
     optimizer = optim.Adam(model.parameters(), lr=1.0, betas=(0.9, 0.98), eps=1e-9)
-    scheduler = NoamLR(optimizer, d_model=cfg.d_model, warmup_steps=4000)
+    scheduler = NoamLR(optimizer, d_model=cfg.d_model, warmup_steps=1000)
     scaler = GradScaler(enabled=(device.type == "cuda"))
 
     best_val = float("inf")
-    patience = 6          # FIX: 6 thay vì 3 (Post-LN cần nhiều thời gian hơn)
+    patience = 6
     bad_epochs = 0
     log = []
 
@@ -116,7 +117,7 @@ def train_one_config(cfg: ModelConfig, name: str, epochs=10, batch_size=32,
 
         train_loss = total_loss / len(train_loader)
 
-        # Validate
+        # Validate (dùng val_criterion không smoothing để so sánh chuẩn xác)
         model.eval()
         val_loss = 0
         with torch.no_grad():
@@ -126,7 +127,7 @@ def train_one_config(cfg: ModelConfig, name: str, epochs=10, batch_size=32,
                 src_mask, tgt_mask, mem_mask = model.create_mask(src, tgt_in)
                 with autocast(enabled=(device.type == "cuda")):
                     logits = model(src, tgt_in, src_mask, tgt_mask, mem_mask)
-                    loss = criterion(logits.reshape(-1, cfg.vocab_size), tgt_exp.reshape(-1))
+                    loss = val_criterion(logits.reshape(-1, cfg.vocab_size), tgt_exp.reshape(-1))
                 val_loss += loss.item()
         val_loss /= len(val_loader)
 
@@ -168,7 +169,6 @@ def main():
     }
     results = {}
     for name, cfg in configs.items():
-        # FIX: baseline chạy 15 epoch, các config khác giữ 10
         n_epochs = 15 if name == "baseline" else 10
         ckpt, best_val = train_one_config(cfg, name, epochs=n_epochs)
         results[name] = {"ckpt": ckpt, "best_val": best_val}

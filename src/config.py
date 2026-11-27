@@ -1,5 +1,6 @@
 from dataclasses import dataclass, asdict
 
+
 @dataclass
 class ModelConfig:
     vocab_size: int = 12000
@@ -17,22 +18,22 @@ class ModelConfig:
     weight_tying: bool = False
     drop_path: float = 0.0
     d_ff_swiglu: int = None
-    label_smoothing: float = 0.0
+    label_smoothing: float = 0.1
 
 
 # BASELINE: Post-LN + ReLU + sinusoidal PE (Vaswani 2017)
-# FIX: label_smoothing=0.1 (chuẩn paper gốc) để baseline hội tụ được.
 BASELINE = ModelConfig(
     use_pre_ln=False, ffn_type="relu", use_rel_pos=False,
     weight_tying=False, drop_path=0.0, label_smoothing=0.1,
 )
 
 # Cải tiến từng bước (dùng cho ablation)
-ABL_PRE_LN = ModelConfig(use_pre_ln=True)
+ABL_PRE_LN = ModelConfig(use_pre_ln=True, label_smoothing=0.1)
 
 ABL_PRE_LN_SWIGLU = ModelConfig(
     use_pre_ln=True, ffn_type="swiglu",
     d_ff_swiglu=int(2048 * 2 / 3),   # ≈1365, cân bằng tham số
+    label_smoothing=0.1,
 )
 
 ABL_FULL = ModelConfig(

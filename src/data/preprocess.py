@@ -12,12 +12,13 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 os.makedirs("data/raw", exist_ok=True)
 os.makedirs("data/processed", exist_ok=True)
 
+
 def download_file(url, output_path):
     """Tải file với thanh tiến trình và bỏ qua kiểm tra SSL"""
     print(f"Đang tải: {url}")
     response = requests.get(url, stream=True, verify=False)
     response.raise_for_status()
-    
+
     total_size = int(response.headers.get('content-length', 0))
     with open(output_path, 'wb') as file, tqdm(
         desc=os.path.basename(output_path),
@@ -29,6 +30,7 @@ def download_file(url, output_path):
         for data in response.iter_content(chunk_size=1024):
             size = file.write(data)
             bar.update(size)
+
 
 # 1. Tải dữ liệu về thư mục data/raw
 url_train = "https://huggingface.co/datasets/GEM/web_nlg/resolve/refs%2Fconvert%2Fparquet/en/train/0000.parquet"
@@ -51,35 +53,37 @@ train_df = pd.read_parquet(path_train)
 val_df = pd.read_parquet(path_val)
 test_df = pd.read_parquet(path_test)
 
+
 def process_and_save(df, split_name):
     output_path = f"data/processed/{split_name}.jsonl"
     count = 0
     with open(output_path, "w", encoding="utf-8") as f:
         for _, row in df.iterrows():
             # 1. Lấy văn bản làm source
-            source = row['target']
-            
+            source = row['target'].strip()
+
             # 2. Xử lý triples
             raw_triples = row['input']
             triples_list = []
             serialized_parts = []
-            
+
             for t_str in raw_triples:
                 parts = [p.strip() for p in t_str.split("|")]
                 if len(parts) == 3:
-                    subj = parts[0]
-                    pred = parts[1]
-                    obj = parts[2].strip('"')
-                    
+                    # Thay '_' bằng khoảng trắng và làm sạch dấu ngoặc kép thừa
+                    subj = parts[0].replace("_", " ").strip('" ')
+                    pred = parts[1].strip()
+                    obj = parts[2].replace("_", " ").strip('" ')
+
                     triples_list.append({
                         "subject": subj, "predicate": pred, "object": obj
                     })
                     # Định dạng chuỗi: S | P | O
                     serialized_parts.append(f"{subj} | {pred} | {obj}")
-            
-            # Nối các triple bằng [SEP] và kết thúc bằng [EOS]
-            target_serialized = " [SEP] ".join(serialized_parts) + " [EOS]"
-            
+
+            # Nối các triple bằng [SEP] (không thêm [EOS] vì dataset.py tự thêm)
+            target_serialized = " [SEP] ".join(serialized_parts)
+
             # 3. Lưu dict ra jsonl
             data_dict = {
                 "source": source,
@@ -91,6 +95,7 @@ def process_and_save(df, split_name):
             f.write(json.dumps(data_dict, ensure_ascii=False) + "\n")
             count += 1
     print(f"Đã lưu {count} mẫu vào {output_path}")
+
 
 print("Đang xử lý Train...")
 process_and_save(train_df, "train")

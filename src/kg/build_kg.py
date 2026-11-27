@@ -96,13 +96,17 @@ def export_and_visualize_kg(G: nx.DiGraph, out_dir: str = "runs/kg_output", max_
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--input_jsonl", type=str, default="runs/full/predictions.jsonl")
-    parser.add_argument("--field", type=str, default="pred")
+    parser.add_argument("--field", type=str, default="pred_serialized")
     parser.add_argument("--out_dir", type=str, default="runs/kg_output")
     parser.add_argument("--limit", type=int, default=150)
     args = parser.parse_args()
 
+    texts = []
     with open(args.input_jsonl, "r", encoding="utf-8") as f:
-        texts = [json.loads(line)[args.field] for line in f][: args.limit]
+        for line in list(f)[: args.limit]:
+            row = json.loads(line)
+            val = row.get(args.field) or row.get("pred_serialized") or row.get("pred", "")
+            texts.append(val)
 
     kg = build_knowledge_graph(texts)
     stats = export_and_visualize_kg(kg, out_dir=args.out_dir)

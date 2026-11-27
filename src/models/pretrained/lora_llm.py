@@ -12,7 +12,12 @@ SYSTEM_PROMPT = (
 
 def format_prompt(source: str, target: str | None = None) -> str:
     prompt = f"### Instruction:\n{SYSTEM_PROMPT}\n\n### Input:\n{source}\n\n### Response:\n"
-    return f"{prompt}{target}" if target is not None else prompt
+    if target is None:
+        return prompt
+    target_clean = target.strip()
+    if not target_clean.endswith("[EOS]"):
+        target_clean = f"{target_clean} [EOS]"
+    return f"{prompt}{target_clean}"
 
 
 def build_lora_model(cfg: LLMConfig):
@@ -56,7 +61,9 @@ def build_lora_model(cfg: LLMConfig):
 
 
 def load_lora_for_inference(base_model_name: str, adapter_dir: str, bf16: bool = False):
-    tokenizer = AutoTokenizer.from_pretrained(adapter_dir, trust_remote_code=True)
+    tokenizer = AutoTokenizer.from_pretrained(base_model_name, trust_remote_code=True)
+    if tokenizer.pad_token is None:
+        tokenizer.pad_token = tokenizer.eos_token
     tokenizer.padding_side = "left"
 
     compute_dtype = torch.bfloat16 if bf16 else torch.float16
