@@ -1,6 +1,6 @@
 # Text-to-Knowledge-Graph Extraction: So sánh Kiến trúc Transformer & Fine-tuning LLM (LoRA)
 
-Hệ thống trích xuất tự động các bộ ba tri thức `(head | relation | tail)` từ văn bản phi cấu trúc và hợp nhất thành đồ thị tri thức hoàn chỉnh (Knowledge Graph). Dự án thực nghiệm và đối chiếu toàn diện giữa **4 biến thể kiến trúc Transformer huấn luyện từ đầu (From-Scratch)** và **mô hình ngôn ngữ lớn tiền huấn luyện (Qwen2.5-1.5B tinh chỉnh bằng LoRA)**.
+Hệ thống trích xuất tự động các bộ ba tri thức `(head | relation | tail)` từ văn bản phi cấu trúc và hợp nhất thành đồ thị tri thức hoàn chỉnh (Knowledge Graph). Dự án thực nghiệm và đối chiếu toàn diện trên bộ dữ liệu **WebNLG** giữa **4 biến thể kiến trúc Transformer huấn luyện từ đầu (From-Scratch)** và **mô hình ngôn ngữ lớn tiền huấn luyện (Qwen2.5-1.5B tinh chỉnh bằng LoRA)**.
 
 ---
 
@@ -46,8 +46,8 @@ Kiến trúc `Baseline (Post-LN)` gặp hiện tượng bất ổn định gradi
 ![Model Comparison](figures/2_model_comparison.png)
 
 #### 2.3. Phân rã hiệu năng theo độ phức tạp câu & nhóm chủ đề
-* **Theo số lượng bộ ba trong câu:** Hiệu năng Micro-F1 tăng dần từ câu đơn (`1 triple`: 22.3%) lên câu phức (`>= 3 triples`: 40.8%), trong khi tỷ lệ khớp tuyệt đối cả tập hợp (`Exact Set Acc`) giảm ở câu dài do độ phức tạp tổ hợp.
-* **Theo miền chủ đề:** Nhóm mô hình tự huấn luyện đạt kết quả rất cao ở các chủ đề có khuôn mẫu cố định (`Monument`: 86.5%, `Company`: 78.4%, `Politician`: 78.2%), nhưng gặp hạn chế ở các chủ đề thực thể mở (`City`, `CelestialBody`, `Film`).
+- **Theo số lượng bộ ba trong câu:** Hiệu năng Micro-F1 tăng dần từ câu đơn (`1 triple`: 22.3%) lên câu phức (`>= 3 triples`: 40.8%), trong khi tỷ lệ khớp tuyệt đối cả tập hợp (`Exact Set Acc`) giảm ở câu dài do độ phức tạp tổ hợp.
+- **Theo miền chủ đề:** Nhóm mô hình tự huấn luyện đạt kết quả rất cao ở các chủ đề có khuôn mẫu cố định (`Monument`: 86.5%, `Company`: 78.4%, `Politician`: 78.2%), nhưng gặp hạn chế ở các chủ đề thực thể mở (`City`, `CelestialBody`, `Film`).
 
 | Hiệu năng theo số lượng Triples | Hiệu năng F1 theo 19 nhóm chủ đề |
 | :---: | :---: |
@@ -66,6 +66,13 @@ Các bộ ba hợp lệ sau khi trích xuất được bộ phân tích cú phá
 ## 4. Cấu trúc thư mục dự án
 
 ```text
+├── src/                        # Mã nguồn chính của hệ thống
+│   ├── models/                 # Kiến trúc Custom Transformer (Positional, Attention, SwiGLU)
+│   ├── train/                  # Pipeline huấn luyện, decode & đánh giá Transformer
+│   ├── training/               # Pipeline fine-tuning & đánh giá Qwen2.5-1.5B (LoRA)
+│   ├── utils/                  # Bộ phân tích cú pháp (Triple Parser) & xử lý đồ thị
+│   └── config.py               # Cấu hình siêu tham số (Hyperparameters)
+├── tests/                      # Unit tests kiểm tra parser và luồng dữ liệu
 ├── figures/                    # Biểu đồ phân tích hiệu năng & hội tụ (300 DPI)
 │   ├── 1_loss_curves.png
 │   ├── 2_model_comparison.png
@@ -80,19 +87,31 @@ Các bộ ba hợp lệ sau khi trích xuất được bộ phân tích cú phá
 │   └── kg_output/              # knowledge_graph.png, .json, .graphml
 ├── plot_results.py             # Script vẽ biểu đồ so sánh 5 mô hình
 ├── extra_report_assets.py      # Script vẽ biểu đồ chủ đề & trích xuất case study
+├── requirements.txt            # Danh sách thư viện phụ thuộc
 └── README.md
 ```
 
 ---
 
-## 5. Hướng dẫn tái tạo biểu đồ & kết quả
+## 5. Hướng dẫn cài đặt & Tái tạo kết quả
 
-1. **Cài đặt thư viện cần thiết:**
+1. **Cài đặt môi trường & thư viện:**
    ```bash
-   pip install matplotlib numpy networkx
+   pip install -r requirements.txt
    ```
 
-2. **Xuất lại toàn bộ biểu đồ từ dữ liệu đánh giá (`runs/`):**
+2. **Huấn luyện & Đánh giá mô hình:**
+   ```bash
+   # Huấn luyện và đánh giá nhóm Custom Transformer
+   python -m src.train.train
+   python -m src.train.infer_eval
+
+   # Fine-tuning và đánh giá Qwen2.5-1.5B (LoRA)
+   python -m src.training.train_llm
+   python -m src.training.eval_llm
+   ```
+
+3. **Xuất lại toàn bộ biểu đồ từ kết quả đánh giá (`runs/`):**
    ```bash
    python plot_results.py
    python extra_report_assets.py
