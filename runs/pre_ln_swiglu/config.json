@@ -1,0 +1,17 @@
+{
+  "vocab_size": 12000,
+  "d_model": 512,
+  "n_heads": 8,
+  "n_enc_layers": 6,
+  "n_dec_layers": 6,
+  "d_ff": 2048,
+  "dropout": 0.1,
+  "pad_id": 0,
+  "use_pre_ln": true,
+  "ffn_type": "swiglu",
+  "use_rel_pos": false,
+  "weight_tying": false,
+  "drop_path": 0.0,
+  "d_ff_swiglu": 1365,
+  "label_smoothing": 0.1
+}
