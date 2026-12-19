@@ -7,18 +7,44 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 
+# Map các relation đồng nghĩa mô hình hay sinh lệch (đã bỏ length/author để tránh giảm F1 ở MeanOfTransportation/WrittenWork)
+RELATION_MAP = {
+    "duration": "runtime",
+    "composer": "musicComposer",
+    "field": "professionalField",
+    "fieldOfStudy": "professionalField",
+}
+
+
 def clean_label(text: str) -> str:
     text = text.replace("[EOS]", "").replace("[BOS]", "").replace("[PAD]", "").replace("[UNK]", " ")
     return " ".join(text.split())
+
+
+def normalize_value(text: str) -> str:
+    s = clean_label(str(text))
+    # Chỉ chuẩn hóa dấu trừ Unicode (−) thành dấu trừ ASCII (-)
+    # Giữ nguyên đơn vị trong ngoặc đơn để khớp với gold_triples của MeanOfTransportation/Company
+    s = s.replace("−", "-")
+    return s
+
+
+def normalize_relation(pred: str) -> str:
+    p = clean_label(str(pred))
+    return RELATION_MAP.get(p, p)
 
 
 def parse_serialized_triples(text: str) -> list[tuple[str, str, str]]:
     text = text.replace("[EOS]", "").replace("[BOS]", "").replace("[PAD]", "")
     triples = []
     for part in text.split("[SEP]"):
-        segs = [clean_label(s) for s in part.strip().split("|")]
+        segs = [s.strip() for s in part.strip().split("|")]
         if len(segs) == 3 and all(segs):
-            triples.append((segs[0], segs[1], segs[2]))
+            subj = normalize_value(segs[0])
+            pred = normalize_relation(segs[1])
+            obj = normalize_value(segs[2])
+            if subj and pred and obj:
+                triples.append((subj, pred, obj))
     return triples
 
 
@@ -95,7 +121,7 @@ def export_and_visualize_kg(G: nx.DiGraph, out_dir: str = "runs/kg_output", max_
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--input_jsonl", type=str, default="runs/full/predictions.jsonl")
+    parser.add_argument("--input_jsonl", type=str, default="runs/qwen_full/predictions.jsonl")
     parser.add_argument("--field", type=str, default="pred_serialized")
     parser.add_argument("--out_dir", type=str, default="runs/kg_output")
     parser.add_argument("--limit", type=int, default=150)
@@ -105,8 +131,18 @@ if __name__ == "__main__":
     with open(args.input_jsonl, "r", encoding="utf-8") as f:
         for line in list(f)[: args.limit]:
             row = json.loads(line)
-            val = row.get(args.field) or row.get("pred_serialized") or row.get("pred", "")
-            texts.append(val)
+            triples = row.get("pred_triples")
+            if isinstance(triples, list) and len(triples) > 0:
+                serialized = " [SEP] ".join(
+                    f"{t[0]} | {t[1]} | {t[2]}"
+                    for t in triples
+                    if isinstance(t, (list, tuple)) and len(t) == 3
+                )
+                texts.append(serialized)
+            else:
+                val = row.get(args.field) or row.get("pred_serialized") or row.get("pred", "")
+                if isinstance(val, str):
+                    texts.append(val)
 
     kg = build_knowledge_graph(texts)
     stats = export_and_visualize_kg(kg, out_dir=args.out_dir)
